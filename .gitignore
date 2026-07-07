@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# Generated reports
+competitors_raw.csv
+competitor_analysis.md
+competitor_analysis.xlsx
+youtube_raw.csv
+youtube_analysis.md
+youtube_analysis.xlsx
+youtube_summary.csv
+test_*
+!test_posts.json
+
+# Offline Apify exports (may contain large/private data)
+posts.json
+reels.json

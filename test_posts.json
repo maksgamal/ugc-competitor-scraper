@@ -1,0 +1,67 @@
+[
+  {
+    "ownerUsername": "opulcess",
+    "ownerFollowersCount": 125000,
+    "type": "Sidecar",
+    "url": "https://www.instagram.com/p/TEST001/",
+    "timestamp": "2026-03-15T18:30:00.000Z",
+    "likesCount": 8420,
+    "commentsCount": 312,
+    "caption": "5 things nobody tells you about luxury travel\n\nMost people think it's about money. It's not.",
+    "hashtags": ["#luxurytravel", "#traveltips"],
+    "childPosts": [{"displayUrl": "https://example.com/s1.jpg"}, {"displayUrl": "https://example.com/s2.jpg"}]
+  },
+  {
+    "ownerUsername": "opulcess",
+    "ownerFollowersCount": 125000,
+    "type": "Video",
+    "productType": "clips",
+    "url": "https://www.instagram.com/reel/TEST002/",
+    "timestamp": "2026-03-10T12:00:00.000Z",
+    "likesCount": 15200,
+    "commentsCount": 890,
+    "videoViewCount": 98000,
+    "videoDuration": 42.5,
+    "videoUrl": "https://example.com/reel.mp4",
+    "caption": "POV: you finally book the trip you've been dreaming about for 3 years",
+    "transcript": "So here's what actually happened when I finally booked this trip...",
+    "musicInfo": {"song_name": "Original audio", "uses_original_audio": true}
+  },
+  {
+    "ownerUsername": "opulcess",
+    "ownerFollowersCount": 125000,
+    "type": "Image",
+    "url": "https://www.instagram.com/p/TEST003/",
+    "timestamp": "2026-03-05T09:15:00.000Z",
+    "likesCount": 3100,
+    "commentsCount": 45,
+    "displayUrl": "https://example.com/img.jpg",
+    "caption": "How to find hidden gems in any city (without a tour guide)"
+  },
+  {
+    "ownerUsername": "opulcess",
+    "ownerFollowersCount": 125000,
+    "type": "Video",
+    "productType": "clips",
+    "url": "https://www.instagram.com/reel/TEST004/",
+    "timestamp": "2026-02-28T20:45:00.000Z",
+    "likesCount": 22100,
+    "commentsCount": 1200,
+    "videoViewCount": 210000,
+    "videoDuration": 58.0,
+    "videoUrl": "https://example.com/reel2.mp4",
+    "caption": "The secret hotel booking trick that saved me $4,000 last year",
+    "transcript": "Nobody talks about this but it's literally the easiest way to save money on hotels..."
+  },
+  {
+    "ownerUsername": "opulcess",
+    "ownerFollowersCount": 125000,
+    "type": "Image",
+    "url": "https://www.instagram.com/p/TEST005/",
+    "timestamp": "2026-02-20T14:00:00.000Z",
+    "likesCount": 1800,
+    "commentsCount": 28,
+    "displayUrl": "https://example.com/img2.jpg",
+    "caption": "Sunset in Santorini. Sometimes you just need to stop scrolling and go."
+  }
+]
